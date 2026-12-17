@@ -17,7 +17,7 @@ Then, the main developer and maintainer was Yannik Schaelte.
 Emad Alamoudi was co-developer with various contributions.
 Elba Raimúndez-Álvarez contributed to the examples.
 Felipe Reck contributed to the "look-ahead" Redis-based sampler and example notebook.
-Currently, maintainers are Jonas Arruda and Stephan Grein.
+Currently, maintainers are Jonas Arruda and Kilian Volmer.
 
 Contact
 -------
