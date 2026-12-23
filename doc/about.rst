@@ -19,6 +19,7 @@ Elba Raimúndez-Álvarez contributed to the examples.
 Felipe Reck contributed to the "look-ahead" Redis-based sampler and example notebook.
 Currently, maintainers are Jonas Arruda and Kilian Volmer.
 
+
 Contact
 -------
 
